@@ -1,5 +1,6 @@
 ﻿using ClosedXML.Excel;
 using QuanLyBanHang.Data;
+using QuanLyBanHang.Reports;
 using System.Data;
 
 namespace QuanLyBanHang.Forms
@@ -191,6 +192,15 @@ namespace QuanLyBanHang.Forms
                     MessageBox.Show(ex.Message, "Loi", MessageBoxButtons.OK, MessageBoxIcon.Exclamation);
                 }
             }
+        }
+
+        private void btnInHoaDon_Click(object sender, EventArgs e)
+        {
+            id = Convert.ToInt32(dataGridView.CurrentRow.Cells["ID"].Value.ToString());
+            using (frmInHoaDon inHoaDon = new frmInHoaDon(id))
+            {
+                inHoaDon.ShowDialog();
+            } 
         }
     }
 }

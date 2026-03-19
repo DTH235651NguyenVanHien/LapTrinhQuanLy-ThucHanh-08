@@ -48,7 +48,7 @@
           </Paragraph>
         </Paragraphs>
         <rd:DefaultName>Textbox2</rd:DefaultName>
-        <Top>0.96256cm</Top>
+        <Top>1.59756cm</Top>
         <Left>14.01cm</Left>
         <Height>0.6cm</Height>
         <Width>3.80969cm</Width>
@@ -581,6 +581,35 @@
           </Border>
         </Style>
       </Tablix>
+      <Textbox Name="MoTaKetQuaHienThi">
+        <CanGrow>true</CanGrow>
+        <KeepTogether>true</KeepTogether>
+        <Paragraphs>
+          <Paragraph>
+            <TextRuns>
+              <TextRun>
+                <Value>=</Value>
+                <Style />
+              </TextRun>
+            </TextRuns>
+            <Style />
+          </Paragraph>
+        </Paragraphs>
+        <Top>0.67056cm</Top>
+        <Left>0cm</Left>
+        <Height>0.58773cm</Height>
+        <Width>18.36995cm</Width>
+        <ZIndex>3</ZIndex>
+        <Style>
+          <Border>
+            <Style>None</Style>
+          </Border>
+          <PaddingLeft>2pt</PaddingLeft>
+          <PaddingRight>2pt</PaddingRight>
+          <PaddingTop>2pt</PaddingTop>
+          <PaddingBottom>2pt</PaddingBottom>
+        </Style>
+      </Textbox>
     </ReportItems>
     <Height>5.08cm</Height>
     <Style>
